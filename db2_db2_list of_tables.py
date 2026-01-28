@@ -7,24 +7,24 @@ from datetime import datetime
 
 # Source DB2L configuration
 source_config = {
-    'database': 'DB2L_SYSTEM',
-    'hostname': 'MVSB.GWL.BZ',
-    'port': 5010,
-    'protocol': 'TCPIP',
-    'uid': 'GCMFTDMP',
-    'pwd': 'y9NuEpUH',
-    'schema': 'GRID'
+    'database': '',
+    'hostname': '',
+    'port': ,
+    'protocol': '',
+    'uid': '',
+    'pwd': '',
+    'schema': ''
 }
 
 # Target DB2Q configuration
 target_config = {
-    'database': 'DB2Q',
-    'hostname': 'mvsa.gwl.bz',
-    'port': 5018,
-    'protocol': 'TCPIP',
-    'uid': 'GCMFTDMT',
-    'pwd': 'IXAB46E5',
-    'schema': 'GRID'
+    'database': '',
+    'hostname': '',
+    'port': ,
+    'protocol': '',
+    'uid': '',
+    'pwd': '',
+    'schema': ''
 }
 
 log_file = "db2_transfer_log.txt"
@@ -144,4 +144,5 @@ log_progress(
     f"Tables Processed: {global_summary['tables_processed']}\n"
     f"Failed Tables: {global_summary['failed_tables']}\n"
     f"Total Elapsed Time: {elapsed_all/60:.2f} minutes\n"
+
 )
