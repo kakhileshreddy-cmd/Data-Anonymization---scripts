@@ -3,24 +3,24 @@ import ibm_db_dbi
 
 # Source DB2L configuration
 source_config = {
-    'database': 'DB2L_SYSTEM',
-    'hostname': 'MVSB.GWL.BZ',
-    'port': 5010,
-    'protocol': 'TCPIP',
-    'uid': 'GCMFTDMP',
-    'pwd': 'y9NuEpUH',
-    'schema': 'GRID'
+    'database': '',
+    'hostname': '',
+    'port': ,
+    'protocol': '',
+    'uid': '',
+    'pwd': '',
+    'schema': ''
 }
 
 # Target DB2Q configuration
 target_config = {
-    'database': 'DB2Q',
-    'hostname': 'mvsa.gwl.bz',
-    'port': 5018,
-    'protocol': 'TCPIP',
-    'uid': 'GCMFTDMT',
-    'pwd': 'IXAB46E5',
-    'schema': 'GRID'
+    'database': '',
+    'hostname': '',
+    'port': ,
+    'protocol': '',
+    'uid': '',
+    'pwd': '',
+    'schema': ''
 }
 
 def create_conn_str(config):
@@ -57,5 +57,6 @@ target_cursor.close()
 # Close connections
 source_dbi.close()
 target_dbi.close()
+
 
 print(f"Data transfer for table {source_table} from DB2L to DB2Q completed successfully.")
